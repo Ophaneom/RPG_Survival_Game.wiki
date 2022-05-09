@@ -1,1 +1,10 @@
-Welcome to the RPG_Survival_Game wiki!
+TEST
+TEST
+TEST
+TEST
+TEST
+TEST
+TEST
+TEST
+TEST
+TEST
